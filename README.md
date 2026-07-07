@@ -9,3 +9,24 @@ SL IV Lab
  -Art of Reverse Engineering-
  -Carrer options-
  IT Companies
+
+
+
+ DAY 02
+ ###We learned basics of Linux
+•	Shell and BASH
+•	Files system structure: /, /home, /etc, /var, etc.
+•	File & Directory permissions (chmod, chown)
+•	Basic file operations: cp, mv, rm, ls, etc.
+•	Redirection and Pipes: >, >>, |
+•	Wildcards, quoting, and escaping characters	
+
+
+
+DAY 03
+###We learned about some PC & Network Troubleshooting
+It included
+•	Common PC boot issues and solutions
+•	Diagnosing hardware failures: RAM, HDD, GPU, PSU	
+
+
